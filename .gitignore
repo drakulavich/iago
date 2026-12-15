@@ -8,7 +8,8 @@ cli/dist/
 
 # Local agent / dev session state (never part of the project)
 .omc/
-.claude/
+.claude/*
+!.claude/CLAUDE.md
 .codegraph/
 .cocoindex_code/
 

@@ -42,8 +42,8 @@ It is **skill-first**, distributed three ways:
 - **`post.ts` gh PATCH uses `-f` (raw-field), not `-F`.** `gh api -F/--field`
   treats a leading `@` as a file-read; comment bodies starting with `@mention`
   would break. `-f/--raw-field` is the safe static-string flag. Keep it.
-- **Never commit local dev state.** `.omc/`, `.claude/`, `.codegraph/` are
-  gitignored. **Do not `git add -A`** — stage files explicitly. (These dirs were
+- **Never commit local dev state.** `.omc/`, `.claude/` (but for this file) and
+  `.codegraph/` are gitignored. **Do not `git add -A`** — stage files explicitly. (These dirs were
   once swept into a PR by `git add -A`.)
 - **Versions stay aligned.** `cli/package.json`, `.claude-plugin/plugin.json`,
   and `.claude-plugin/marketplace.json` (both `version` fields) move together.
@@ -73,7 +73,7 @@ bunx @drakulavich/iago install --force          # npx also works; `doctor` shows
 ```
 
 Full install options (`curl`, `--target`, `--version`, `doctor`) and end-user
-usage live in [README.md](./README.md) — this file keeps only the canonical path.
+usage live in [README.md](../README.md) — this file keeps only the canonical path.
 
 ## Repo structure
 

@@ -11,7 +11,7 @@ OpenSpec change deltas against a trustworthy reference instead of tribal knowled
 
 > **Status.** The corpus is being established. Capabilities are extracted into
 > `specs/<name>/spec.md` as they are written; the table below lists the planned
-> set and links each one once its spec lands. Until then, `CLAUDE.md`,
+> set and links each one once its spec lands. Until then, `.claude/CLAUDE.md`,
 > `iago/SKILL.md`, and `docs/superpowers/` are the closest record.
 
 ## How to read these specs
