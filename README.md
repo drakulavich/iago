@@ -68,7 +68,7 @@ run, without locking you into a SaaS reviewer.
 - [Usage, diagram types & `/review` hookup](docs/usage.md)
 - [Diagram-selection rubric](iago/references/diagram-selection.md)
 - [Contributing — repo layout, build & test](docs/development.md)
-- Agent config: [`AGENTS.md`](AGENTS.md) → [`CLAUDE.md`](CLAUDE.md)
+- Agent config: [`AGENTS.md`](AGENTS.md) → [`.claude/CLAUDE.md`](.claude/CLAUDE.md)
 
 ## License
 
